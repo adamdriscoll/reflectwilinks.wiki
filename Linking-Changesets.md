@@ -14,6 +14,6 @@ Click the source control settings.
 
 Add a new checkin-note called *SourceChangesetId* 
 
-https://raw.githubusercontent.com/adamdriscoll/reflectwilinks/master/docs/CheckinNotes.png
+![](https://raw.githubusercontent.com/adamdriscoll/reflectwilinks/master/docs/CheckinNotes.png)
 
 After doing this a new changeset check-in note will be added by the TFS Integration Tools that indicates the link to the matching source system ID. 
